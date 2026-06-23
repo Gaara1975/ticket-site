@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fan Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <h1>Get Your <span>Fan Card</span></h1>
+    <p>Choose your tier · unlock perks</p>
+  </header>
+
+  <main>
+
+    <!-- TIER SELECTION -->
+    <section id="selection" class="tiers-grid">
+
+      <div class="tier-card" data-tier="regular">
+        <h3>Regular</h3>
+        <p class="price">$100</p>
+        <ul>
+          <li>Digital fan card</li>
+          <li>Fan community access</li>
+          <li>Monthly newsletter</li>
+          <li>Entry to giveaways</li>
+        </ul>
+        <button class="selectBtn">Select</button>
+      </div>
+
+      <div class="tier-card vip" data-tier="vip">
+        <span class="badge">Popular</span>
+        <h3>VIP</h3>
+        <p class="price">$500</p>
+        <ul>
+          <li>Everything in Regular</li>
+          <li>Virtual meet & greet</li>
+          <li>Early access to events</li>
+          <li>Exclusive behind-the-scenes content</li>
+          <li>Priority seating</li>
+        </ul>
+        <button class="selectBtn">Select</button>
+      </div>
+
+      <div class="tier-card vvip" data-tier="vvip">
+        <h3>VVIP</h3>
+        <p class="price">$1000</p>
+        <ul>
+          <li>Everything in VIP</li>
+          <li>In-person meet & greet</li>
+          <li>Backstage pass</li>
+          <li>Signed merchandise</li>
+          <li>Personal video shoutout</li>
+          <li>Verified VVIP badge</li>
+        </ul>
+        <button class="selectBtn">Select</button>
+      </div>
+
+    </section>
+
+    <!-- CHECKOUT -->
+    <section id="checkout" class="checkout-panel hidden">
+      <h2>Checkout</h2>
+      <p id="checkoutTier"></p>
+      <p id="checkoutPrice" class="price"></p>
+      <input type="email" id="email" placeholder="Your email">
+      <button id="payBtn">Pay Now</button>
+      <button id="backBtn" class="ghost">Back</button>
+    </section>
+
+    <!-- PAYMENT SUCCESS (with QR) -->
+    <section id="successPanel" class="checkout-panel hidden">
+      <h2>✅ Payment Successful</h2>
+      <p id="successRef" class="ref"></p>
+      <a id="qrLink" target="_blank">
+        <img id="qrCode" alt="QR code">
+      </a>
+      <p class="hint">Scan or tap to verify</p>
+      <p class="hint" style="margin: 14px 0;">One last step before your card is ready.</p>
+      <button id="continueBtn">Continue</button>
+    </section>
+
+    <!-- DETAILS FORM -->
+    <section id="detailsForm" class="checkout-panel hidden">
+      <h2>Your Details</h2>
+      <input type="text" id="fullName" placeholder="Full name">
+      <input type="email" id="detailsEmail" placeholder="Email">
+      <input type="text" id="address" placeholder="Address">
+      <button id="submitDetailsBtn">Get My Card</button>
+    </section>
+
+    <!-- FINAL FAN CARD -->
+    <section id="ticketView" class="ticket hidden">
+      <div class="ticket-stub">
+        <h2>⭐ Fan Card</h2>
+        <p id="ticketTierName" class="tier-name"></p>
+        <hr>
+        <p id="ticketHolder" class="holder-name"></p>
+        <p id="ticketAddress" class="addr"></p>
+        <p id="ticketRef" class="ref"></p>
+        <p class="hint">Your fan card is ready</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
